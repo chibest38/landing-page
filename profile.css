@@ -1,0 +1,46 @@
+*{
+    margin: 1;
+    padding: 1;
+}
+
+body{
+    background-color: pink;
+}
+
+div{
+    justify-items: center;
+    text-align: center;
+    align-items: center;
+    box-sizing: border-box;
+}
+
+.name{
+    justify-self: center;
+     color: red;
+     font-size: x-large;
+     font-family: sans-serif;
+}
+  
+.img{
+    justify-self: center;
+    align-self: center;
+    text-align: center;
+}
+
+li{
+    list-style: none;
+    padding: 1px;
+    margin: 1px;
+    color: black;
+}
+
+li a{
+    display: flex;
+}
+
+
+.border{
+    border-color: blue;
+    border: 20px;
+    border-radius: 20px;
+}

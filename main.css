@@ -1,0 +1,115 @@
+/* Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html{
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: black;
+  color: white;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  height: 100vh;
+  background-image: url(image/modern-desktop-background-geometric-blue-design-vector_53876-135923.avif);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  position: relative;
+  z-index: 1000;
+}
+
+.logo h1 {
+  color: yellowgreen;
+  margin-bottom: 600px;
+  justify-self: left;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+  margin-bottom: 600px;
+}
+
+nav ul li a {
+  color: yellowgreen;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+nav ul li a:hover {
+  color: white;
+}
+
+/* Hamburger */
+.hamburger {
+  display: none;
+  font-size: 30px;
+  cursor: pointer;
+  color: yellowgreen;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 768px) {
+  
+   header{
+    background-image: url(image/Modern\ Workspace\ Setup.jpeg);
+   }
+  .hamburger {
+    display: flex;
+    margin-bottom: 600px;
+    margin-left: 150px;
+    justify-content: center;
+    align-items:center ;
+    text-align: center;
+    padding: 20px ;
+  }
+
+  nav ul {
+    display: none;
+    flex-direction: column;
+    background-color: rgba(0, 0, 0, 0.95);
+    position: absolute;
+    top: 70px;
+    right: 0;
+    width: 100%;
+    text-align: center;
+  }
+
+  nav ul.show {
+    display: flex;
+  }
+
+  nav li {
+    padding: 15px 0;
+  }
+}
+
+/* Section Styles */
+section {
+  padding: 80px 30px;
+  text-align: center;
+}
+
+h2 {
+  margin-bottom: 20px;
+  color: yellowgreen;
+}
+
+p {
+  max-width: 600px;
+  margin: 0 auto;
+  font-size: 1.1em;
+}

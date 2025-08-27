@@ -1,0 +1,157 @@
+/* Reset and Base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: sans-serif;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  color: white;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: darkblue;
+  padding: 10px 20px;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: white;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+}
+
+.nav-links li {
+  margin: 0 10px;
+}
+
+.nav-links a {
+  color: yellowgreen;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.nav-links a.active {
+  color: wheat;
+}
+
+.nav-links a i {
+  margin-right: 5px;
+}
+
+/* Hamburger & Dark Toggle */
+.hamburger, .dark-toggle {
+  display: none;
+  cursor: pointer;
+}
+
+.hamburger i, .dark-toggle i {
+  font-size: 24px;
+  color: yellowgreen;
+}
+
+/* Hero Section */
+.hero {
+  text-align: center;
+  margin-top: 150px;
+  font-size: x-large;
+  color: black;
+}
+
+button {
+  border: 3px solid yellowgreen;
+  height: 40px;
+  width: 150px;
+  font-size: large;
+  font-weight: 100;
+  border-radius: 50px;
+  transition: 0.5s ease;
+}
+
+button:hover {
+  background-color: black;
+  color: brown;
+}
+
+/* View Section */
+.view {
+  text-align: center;
+  margin: 50px 0;
+  color: black;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hamburger {
+    display: block;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: 60px;
+    left: 0;
+    background-color: darkblue;
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+    display: none;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .nav-links li {
+    margin: 15px 0;
+  }
+
+  .dark-toggle {
+    display: block;
+  }
+}
+
+/* Dark Mode */
+body.dark-mode {
+  background-color: #121212;
+  background-image: none;
+  color: #ddd;
+}
+
+body.dark-mode .navbar {
+  background-color: #1e1e1e;
+}
+
+body.dark-mode .nav-links a {
+  color: lightgreen;
+}
+
+body.dark-mode .nav-links a.active {
+  color: gold;
+}
+
+body.dark-mode button {
+  border-color: lightgreen;
+}
+
+body.dark-mode button:hover {
+  background-color: #333;
+  color: #ffb6b6;
+}
+
+body.dark-mode .view {
+  background-color: rgba(255, 255, 255, 0.05);
+}

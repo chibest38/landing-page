@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gentle Lion Tech</title>
+    <link rel="stylesheet" href="./project.css" />
+    <link rel="shortcut icon" href="image/css.png" type="image/x-icon" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- Header and Navigation -->
+    <header>
+      <nav class="navbar">
+        <div class="logo">GLT</div>
+
+        <div class="dark-toggle" id="darkToggle" title="Toggle Dark Mode">
+          <i class="fas fa-moon"></i>
+        </div>
+
+        <div class="hamburger" id="hamburger">
+          <i class="fas fa-bars"></i>
+        </div>
+
+        <ul class="nav-links" id="nav-links">
+          <li>
+            <a href="./main.html" class="active"
+              ><i class="fas fa-home"></i> Home</a
+            >
+          </li>
+          <li>
+            <a href="./project.html"><i class="fas fa-code"></i> Projects</a>
+          </li>
+          <li>
+            <a href="./contact.html"><i class="fas fa-phone"></i> Contact</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <h1>Welcome to Gentle Lion Tech</h1>
+      <p>Empowering innovation with courage and code.</p>
+      <a href="#"><button>Explore Projects</button></a>
+    </section>
+
+    <!-- Project Section -->
+    <section id="projects" class="view">
+      <h1>Our Featured Project</h1>
+      <p>This is where we showcase our innovation and talent.</p>
+      <a href="#"><button>View Project</button></a>
+    </section>
+    <section id="projects" class="view">
+      <h1>Our Featured Project</h1>
+      <p>A calculator APP</p>
+      <a href="./calculator.html"><button>View Project</button></a>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="view">
+      <h1>Contact Us</h1>
+      <p>Email: hello@glt.com | Phone: +123 456 7890</p>
+    </section>
+
+    <!-- JavaScript -->
+    <script>
+      const hamburger = document.getElementById("hamburger");
+      const navLinks = document.getElementById("nav-links");
+      const darkToggle = document.getElementById("darkToggle");
+      const body = document.body;
+
+      hamburger.addEventListener("click", () => {
+        navLinks.classList.toggle("active");
+      });
+
+      darkToggle.addEventListener("click", () => {
+        body.classList.toggle("dark-mode");
+        const icon = darkToggle.querySelector("i");
+        icon.classList.toggle("fa-moon");
+        icon.classList.toggle("fa-sun");
+      });
+    </script>
+  </body>
+</html>

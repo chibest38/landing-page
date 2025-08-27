@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>my SKILL</title>
+    <link rel="stylesheet" href="./skill.css" />
+    <link rel="icon" href="image/Cozy Lamp and Ceramic Figure.jpeg" />
+  </head>
+  <body>
+    <header>
+      <nav class="navbar">
+        <div class="logo">ChiBest</div>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="./main.html">Home</a></li>
+          <li><a href="./about.html">About</a></li>
+          <li><a href="./project.html">Project</a></li>
+          <li><a href="./contact.html">CONTACT</a></li>
+          <li><a href="./skill.html" class="active">SKILL</a></li>
+        </ul>
+
+        <!-- Inside the navbar, next to the hamburger or nav-links -->
+        <div class="dark-toggle">
+          <label class="switch">
+            <input type="checkbox" id="darkModeToggle" />
+            <span class="slider round"></span>
+          </label>
+        </div>
+
+        <div class="hamburger" id="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </nav>
+    </header>
+
+    <section class="skills-section fade-in">
+      <div class="container">
+        <h2>My Skills</h2>
+        <div class="skill">
+          <span>HTML</span>
+          <div class="bar"><div class="progress html"></div></div>
+        </div>
+        <div class="skill">
+          <span>CSS</span>
+          <div class="bar"><div class="progress css"></div></div>
+        </div>
+        <div class="skill">
+          <span>JavaScript</span>
+          <div class="bar"><div class="progress js"></div></div>
+        </div>
+        <div class="skill">
+          <span>Responsive Design</span>
+          <div class="bar"><div class="progress responsive"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <script src="./skill.js"></script>
+  </body>
+</html>
