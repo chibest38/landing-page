@@ -6,7 +6,7 @@ document.getElementById("loginForm").addEventListener("submit", function(e) {
     const password = document.getElementById("password").value.trim();
     const message = document.getElementById("message");
 
-    if (username === "gentle lion" && password === "1234") {
+    if (username === "admin" && password === "admin") {
         message.style.color = "green";
         message.textContent = "Login successful!";
         window.location.href = "main.html"
